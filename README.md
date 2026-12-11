@@ -84,15 +84,16 @@
 - Independently choose the old, X default, or newer icon-based tab style for Home, profiles, Explore, and search details.
 - Tint the brand icon at the top of Home with the theme color, as old Twitter did, instead of rendering it in black or white.
 - Replace the 𝕏 logo with the Twitter bird, including a custom wing-flap animation for the Home pull-to-refresh indicator.
+- Turn the new pull-to-refresh indicator on or off.
 - Replace the Home navigation icon with the birdhouse icon.
 - Replace the post FAB button icon with the quill icon.
 - Use the system font instead of Chirp.
 - Use Twemoji like the web app and old Twitter.
-- Force shared-element transitions when opening images.
+- Use Shared-element transitions to separately configure seamless zoom transitions when opening images, video shared-element transitions, and post zoom transitions, with a Default or Alternate style for post zoom transitions.
 - Enable or disable a horizontal carousel for multi-image posts.
 - Choose a predictive back style.
 - Enable larger avatars in the timeline.
-- Toggle X's redesigned Settings screen and new account switcher. On supported X beta builds, choose whether to use the new underlay sidebar.
+- Toggle X's new account switcher. Choose whether to use the new underlay sidebar.
 - Customize the sidebar width under Appearance.
 
 ### Navigation & layout
@@ -110,7 +111,7 @@
 - Prevent the Home timeline from refreshing automatically when the app starts or tab is switched.
 - Remember and restore the last tab when the app starts.
 - Remember and restore the last scroll position in the timeline when the app starts.
-- Prevent post links from opening inline in the Home timeline.
+- Expose the "Open post links" option in X Settings → Timeline, and change how post links open there.
 - Use Profile Disguise to change how your own display name, handle, and avatar appear locally on this device.
 - Set profile media tabs to a single Media tab, separate Photos and Videos tabs, or a combined tab that opens to a chosen media type by default.
 - Remove the standalone Reposts tab and return reposts to the Posts tab.
@@ -135,7 +136,6 @@
 - Hide the Grok button in the post detail toolbar.
 - Independently manage the `Reply`, `Repost`, `Like`, `Dislike`, `Views`, `Bookmark`, and `Share` action buttons below timeline posts, the main post on the detail screen, other users' replies, and your own replies.
 - Skip age-verification overlays on media.
-- Enable faster video playback by long-pressing.
 - Preview poll results.
 
 ### Other features
